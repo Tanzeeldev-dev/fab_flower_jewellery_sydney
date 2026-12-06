@@ -3,7 +3,7 @@ import ArchImage from "./ArchImage";
 
 export default function PageHero({ eyebrow, title, intro, image, alt, meta }) {
   return (
-    <section className="px-5 pb-14 pt-12 sm:px-8 md:px-12 md:pb-20 md:pt-16">
+    <section className="px-[30px] pb-14 pt-12 sm:px-8 md:px-12 md:pb-20 md:pt-16">
       <div className="mx-auto grid max-w-[1400px] items-center gap-10 md:grid-cols-12 md:gap-16">
         <div className="md:col-span-6">
           {eyebrow && (

@@ -5,7 +5,7 @@ import { PROCESS } from "@/lib/site";
 
 export default function OrderingSection() {
   return (
-    <section className="px-5 py-20 sm:px-8 md:px-12 md:py-28">
+    <section className="px-[30px] py-20 sm:px-8 md:px-12 md:py-28">
       <div className="mx-auto grid max-w-[1400px] gap-12 md:grid-cols-12 md:gap-16">
         <div className="md:col-span-5">
           <SectionLabel number="04">Ordering</SectionLabel>

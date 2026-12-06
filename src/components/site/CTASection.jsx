@@ -10,7 +10,7 @@ export default function CTASection({
   secondaryLabel = "Send an enquiry",
 }) {
   return (
-    <section className="relative overflow-hidden bg-blush px-5 py-20 sm:px-8 md:px-12 md:py-28">
+    <section className="relative overflow-hidden bg-blush px-[30px] py-20 sm:px-8 md:px-12 md:py-28">
       <Petals tone="ivory" />
       <div className="relative mx-auto max-w-2xl text-center">
         <p className="font-heading text-[10px] font-medium uppercase tracking-[0.3em] text-plum/55">

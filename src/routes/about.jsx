@@ -41,7 +41,7 @@ function AboutPage() {
         meta={OWNER}
       />
 
-      <section className="px-5 py-16 sm:px-8 md:px-12 md:py-24">
+      <section className="px-[30px] py-16 sm:px-8 md:px-12 md:py-24">
         <div className="mx-auto grid max-w-[1400px] gap-12 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-5">
             <SectionLabel number="01">The story</SectionLabel>
@@ -81,7 +81,7 @@ function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-blush/35 px-5 py-16 sm:px-8 md:px-12 md:py-24">
+      <section className="bg-blush/35 px-[30px] py-16 sm:px-8 md:px-12 md:py-24">
         <div className="mx-auto max-w-[1400px]">
           <SectionLabel number="02">What stays the same</SectionLabel>
           <Reveal>
@@ -111,7 +111,7 @@ function AboutPage() {
         </div>
       </section>
 
-      <section className="px-5 py-16 sm:px-8 md:px-12 md:py-24">
+      <section className="px-[30px] py-16 sm:px-8 md:px-12 md:py-24">
         <div className="mx-auto grid max-w-[1400px] grid-cols-2 gap-3 sm:gap-4 md:grid-cols-12">
           <Reveal className="col-span-2 md:col-span-5">
             <div className="relative aspect-[4/5] overflow-hidden bg-blush/40">

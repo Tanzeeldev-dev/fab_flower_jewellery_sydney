@@ -34,7 +34,7 @@ function ContactPage() {
 
   return (
     <>
-      <section className="px-5 pb-16 pt-12 sm:px-8 md:px-12 md:pb-24 md:pt-16">
+      <section className="px-[30px] pb-16 pt-12 sm:px-8 md:px-12 md:pb-24 md:pt-16">
         <div className="mx-auto grid max-w-[1400px] gap-12 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-5">
             <ContactAside />
@@ -45,7 +45,7 @@ function ContactPage() {
         </div>
       </section>
 
-      <section className="border-t border-gold/30 bg-blush/25 px-5 py-16 sm:px-8 md:px-12 md:py-24">
+      <section className="border-t border-gold/30 bg-blush/25 px-[30px] py-16 sm:px-8 md:px-12 md:py-24">
         <div className="mx-auto grid max-w-[1400px] gap-10 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-4">
             <SectionLabel number="01">Questions</SectionLabel>

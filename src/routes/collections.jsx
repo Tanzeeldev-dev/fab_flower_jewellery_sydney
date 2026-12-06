@@ -61,7 +61,7 @@ function CollectionsPage() {
 
       <FilterPills active={active} onChange={setActive} />
 
-      <section className="px-5 py-14 sm:px-8 md:px-12 md:py-20">
+      <section className="px-[30px] py-14 sm:px-8 md:px-12 md:py-20">
         <div className="mx-auto max-w-[1400px]">
           <div className="grid grid-cols-2 gap-x-5 gap-y-12 md:grid-cols-3 lg:grid-cols-4 lg:gap-x-6">
             <AnimatePresence mode="popLayout" initial={false}>

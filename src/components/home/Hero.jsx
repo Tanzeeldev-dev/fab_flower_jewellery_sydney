@@ -1,7 +1,6 @@
 import { useEffect, useRef } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "@tanstack/react-router";
-import Petals from "@/components/site/Petals";
 import { HERO_VIDEO } from "@/lib/site";
 import { EASE } from "@/lib/motion";
 
@@ -62,9 +61,8 @@ export default function Hero() {
         aria-hidden
         className="absolute inset-0 bg-[linear-gradient(to_top,rgba(94,47,63,0.88)_0%,rgba(94,47,63,0.42)_38%,rgba(94,47,63,0.18)_68%,rgba(94,47,63,0.45)_100%)]"
       />
-      <Petals tone="ivory" />
 
-      <div className="relative mx-auto w-full max-w-[1400px] px-5 pb-16 pt-32 sm:px-8 md:px-12 md:pb-24">
+      <div className="relative mx-auto w-full max-w-[1400px] px-[30px] pb-16 pt-32 sm:px-8 md:px-12 md:pb-24">
         <motion.p
           initial={reduce ? false : { opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
@@ -93,7 +91,7 @@ export default function Hero() {
           initial={reduce ? false : { opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.65, ease: EASE }}
-          className="mt-7 max-w-xl font-body text-[15px] leading-[1.75] text-ivory/80 sm:text-[17px]"
+          className="mt-7 max-w-xl border border-ivory/30 bg-ivory/12 px-5 py-4 font-body text-[15px] leading-[1.75] text-ivory/90 shadow-[0_0_0_1px_rgba(251,247,245,0.08),0_0_28px_rgba(200,164,93,0.35),inset_0_1px_0_rgba(251,247,245,0.22)] backdrop-blur-md sm:text-[17px]"
         >
           Fresh-flower jewellery, gajra and garlands for brides, haldi, baby showers and festivals,
           strung by hand and shipped across Australia.

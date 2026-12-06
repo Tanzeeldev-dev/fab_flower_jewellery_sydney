@@ -9,7 +9,7 @@ export default function HowItsMade() {
   const reduce = useReducedMotion();
 
   return (
-    <section className="bg-ivory px-5 py-20 sm:px-8 md:px-12 md:py-28">
+    <section className="bg-ivory px-[30px] py-20 sm:px-8 md:px-12 md:py-28">
       <div className="mx-auto max-w-[1400px]">
         <SectionLabel number="06">The making</SectionLabel>
         <Reveal>

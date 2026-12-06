@@ -2,7 +2,7 @@ import { CATEGORIES } from "@/lib/site";
 
 export default function FilterPills({ active, onChange }) {
   return (
-    <div className="sticky top-[60px] z-30 -mx-5 border-y border-gold/30 bg-ivory/95 px-5 py-4 backdrop-blur-md sm:-mx-8 sm:px-8 md:-mx-12 md:px-12">
+    <div className="sticky top-[60px] z-30 -mx-[30px] border-y border-gold/30 bg-ivory/95 px-[30px] py-4 backdrop-blur-md sm:-mx-8 sm:px-8 md:-mx-12 md:px-12">
       <div className="mx-auto flex max-w-[1400px] gap-6 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {CATEGORIES.map((category) => {
           const isActive = active === category.key;

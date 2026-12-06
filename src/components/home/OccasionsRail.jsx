@@ -24,7 +24,7 @@ export default function OccasionsRail() {
   }, [api, paused]);
 
   return (
-    <section className="bg-blush/35 px-[30px] py-20 sm:px-8 md:px-12 md:py-28">
+    <section className="bg-blush/35 px-[30px] py-20 sm:px-10 md:px-16 lg:px-20 md:py-28">
       <div className="mx-auto max-w-[1400px]">
         <div className="flex items-end justify-between gap-6">
           <div className="min-w-0">

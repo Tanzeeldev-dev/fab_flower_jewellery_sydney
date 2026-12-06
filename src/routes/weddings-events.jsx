@@ -42,7 +42,7 @@ function WeddingsPage() {
         meta="Sydney · Shipping Australia-wide"
       />
 
-      <section className="px-[30px] pb-8 sm:px-8 md:px-12">
+      <section className="px-[30px] pb-8 sm:px-10 md:px-16 lg:px-20">
         <div className="mx-auto max-w-[1400px] space-y-16 md:space-y-24">
           {EVENTS.map((event, i) => (
             <EventBlock key={event.name} event={event} reverse={i % 2 === 1} />
@@ -50,7 +50,7 @@ function WeddingsPage() {
         </div>
       </section>
 
-      <section className="bg-blush/35 px-[30px] py-20 sm:px-8 md:px-12 md:py-28">
+      <section className="bg-blush/35 px-[30px] py-20 sm:px-10 md:px-16 lg:px-20 md:py-28">
         <div className="mx-auto grid max-w-[1400px] items-center gap-10 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-5">
             <Reveal>
@@ -92,7 +92,7 @@ function WeddingsPage() {
         </div>
       </section>
 
-      <section className="px-[30px] py-20 sm:px-8 md:px-12 md:py-28">
+      <section className="px-[30px] py-20 sm:px-10 md:px-16 lg:px-20 md:py-28">
         <div className="mx-auto grid max-w-[1400px] gap-12 md:grid-cols-12 md:gap-16">
           <div className="md:col-span-5">
             <SectionLabel number="02">Process</SectionLabel>

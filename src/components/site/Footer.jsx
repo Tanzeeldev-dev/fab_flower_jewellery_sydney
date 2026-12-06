@@ -19,7 +19,7 @@ export default function Footer() {
     <footer className="relative bg-plum text-ivory">
       <span aria-hidden className="absolute inset-x-0 top-0 h-px bg-gold/50" />
 
-      <div className="mx-auto max-w-[1400px] px-[30px] pb-10 pt-16 sm:px-8 md:px-12 md:pt-20">
+      <div className="mx-auto max-w-[1400px] px-[30px] pb-10 pt-16 sm:px-10 md:px-16 lg:px-20 md:pt-20">
         <div className="grid gap-12 md:grid-cols-12 md:gap-10">
           <div className="md:col-span-4">
             <p className="max-w-xs font-body text-[14px] leading-[1.8] text-ivory/60">

@@ -62,7 +62,7 @@ export default function Hero() {
         className="absolute inset-0 bg-[linear-gradient(to_top,rgba(94,47,63,0.88)_0%,rgba(94,47,63,0.42)_38%,rgba(94,47,63,0.18)_68%,rgba(94,47,63,0.45)_100%)]"
       />
 
-      <div className="relative mx-auto w-full max-w-[1400px] px-[30px] pb-16 pt-32 sm:px-8 md:px-12 md:pb-24">
+      <div className="relative mx-auto w-full max-w-[1400px] px-[30px] pb-16 pt-32 sm:px-10 md:px-16 lg:px-20 md:pb-24">
         <motion.p
           initial={reduce ? false : { opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}

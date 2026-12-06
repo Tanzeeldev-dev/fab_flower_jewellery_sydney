@@ -27,7 +27,7 @@ export default function Header() {
         }`}
       >
         <div
-          className={`mx-auto flex max-w-[1400px] items-center justify-between px-[30px] transition-all duration-500 sm:px-8 md:px-12 ${
+          className={`mx-auto flex max-w-[1400px] items-center justify-between px-[30px] transition-all duration-500 sm:px-10 md:px-16 lg:px-20 ${
             scrolled ? "py-3" : "py-5 md:py-6"
           }`}
         >
@@ -65,7 +65,7 @@ export default function Header() {
             </a>
             <Link
               to="/contact"
-              className={`hidden border px-[30px] py-2.5 font-heading text-[11px] uppercase tracking-[0.16em] transition-colors duration-300 sm:block ${
+              className={`hidden border px-5 py-2.5 font-heading text-[11px] uppercase tracking-[0.16em] transition-colors duration-300 sm:block ${
                 overHero
                   ? "border-ivory/50 text-ivory hover:bg-ivory hover:text-plum"
                   : "border-plum/30 text-plum hover:bg-plum hover:text-ivory"

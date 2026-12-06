@@ -24,7 +24,7 @@ const RATIOS = [
 
 export default function WorkGallery() {
   return (
-    <section className="px-[30px] py-20 sm:px-8 md:px-12 md:py-28">
+    <section className="px-[30px] py-20 sm:px-10 md:px-16 lg:px-20 md:py-28">
       <div className="mx-auto max-w-[1400px]">
         <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
           <div>

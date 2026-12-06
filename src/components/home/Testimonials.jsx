@@ -4,7 +4,7 @@ import { TESTIMONIALS } from "@/lib/site";
 
 export default function Testimonials() {
   return (
-    <section className="border-t border-gold/30 bg-ivory px-[30px] py-20 sm:px-8 md:px-12 md:py-28">
+    <section className="border-t border-gold/30 bg-ivory px-[30px] py-20 sm:px-10 md:px-16 lg:px-20 md:py-28">
       <div className="mx-auto max-w-[1400px]">
         <SectionLabel number="08">Kind words</SectionLabel>
         <Reveal>

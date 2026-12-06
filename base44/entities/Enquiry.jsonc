@@ -1,0 +1,95 @@
+{
+  "name": "Enquiry",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Name"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Phone"
+    },
+    "email": {
+      "type": "string",
+      "title": "Email"
+    },
+    "event_date": {
+      "type": "string",
+      "title": "Event date"
+    },
+    "location": {
+      "type": "string",
+      "title": "Suburb and state"
+    },
+    "occasion": {
+      "type": "string",
+      "title": "Occasion"
+    },
+    "items": {
+      "type": "array",
+      "title": "Items interested in",
+      "items": {
+        "type": "string"
+      }
+    },
+    "outfit_colours": {
+      "type": "string",
+      "title": "Outfit colours"
+    },
+    "message": {
+      "type": "string",
+      "title": "Message"
+    },
+    "inspiration_file": {
+      "type": "string",
+      "title": "Inspiration image file name"
+    },
+    "status": {
+      "type": "string",
+      "title": "Status",
+      "enum": [
+        "new",
+        "quoted",
+        "booked",
+        "closed"
+      ],
+      "enumColors": [
+        "blue",
+        "yellow",
+        "green",
+        "gray"
+      ],
+      "default": "new"
+    }
+  },
+  "required": [
+    "name",
+    "phone"
+  ],
+  "rls": {
+    "create": {},
+    "read": {
+      "$or": [
+        {
+          "created_by_id": "{{user.id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

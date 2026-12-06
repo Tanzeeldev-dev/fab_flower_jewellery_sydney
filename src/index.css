@@ -1,0 +1,163 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600&family=Inter:wght@400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Brand */
+    --ivory: 20 43% 97%;
+    --blush: 351 57% 89%;
+    --rose: 347 51% 70%;
+    --plum: 340 33% 28%;
+    --sage: 134 20% 31%;
+    --gold: 40 49% 57%;
+    --ink: 340 11% 16%;
+
+    /* Semantic */
+    --background: 20 43% 97%;
+    --foreground: 340 11% 16%;
+    --card: 0 0% 100%;
+    --card-foreground: 340 11% 16%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 340 11% 16%;
+    --primary: 340 33% 28%;
+    --primary-foreground: 20 43% 97%;
+    --secondary: 351 57% 89%;
+    --secondary-foreground: 340 33% 28%;
+    --muted: 24 22% 94%;
+    --muted-foreground: 340 8% 38%;
+    --accent: 351 57% 89%;
+    --accent-foreground: 340 33% 28%;
+    --destructive: 0 60% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 33 28% 88%;
+    --input: 33 24% 85%;
+    --ring: 347 51% 70%;
+    --radius: 0.5rem;
+
+    --font-heading: "Sora", ui-sans-serif, system-ui, sans-serif;
+    --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+    --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    --sidebar-background: 20 43% 97%;
+    --sidebar-foreground: 340 11% 16%;
+    --sidebar-primary: 340 33% 28%;
+    --sidebar-primary-foreground: 20 43% 97%;
+    --sidebar-accent: 351 57% 89%;
+    --sidebar-accent-foreground: 340 33% 28%;
+    --sidebar-border: 33 28% 88%;
+    --sidebar-ring: 347 51% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading text-plum;
+    font-weight: 300;
+    letter-spacing: -0.02em;
+    line-height: 1.08;
+  }
+
+  ::selection {
+    background: hsl(var(--blush));
+    color: hsl(var(--plum));
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--rose));
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-plum px-7 py-3.5 font-heading text-[11px] uppercase tracking-[0.18em] text-ivory transition-colors duration-300 hover:bg-plum/90;
+  }
+
+  .btn-ivory {
+    @apply inline-flex items-center justify-center gap-2 bg-ivory px-7 py-3.5 font-heading text-[11px] uppercase tracking-[0.18em] text-plum transition-colors duration-300 hover:bg-blush;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 border border-plum/25 px-7 py-3.5 font-heading text-[11px] uppercase tracking-[0.18em] text-plum transition-colors duration-300 hover:border-plum hover:bg-plum hover:text-ivory;
+  }
+
+  .btn-outline-ivory {
+    @apply inline-flex items-center justify-center gap-2 border border-ivory/45 px-7 py-3.5 font-heading text-[11px] uppercase tracking-[0.18em] text-ivory transition-colors duration-300 hover:bg-ivory hover:text-plum;
+  }
+}
+
+@layer utilities {
+  .arch-top {
+    border-radius: 999px 999px 6px 6px;
+  }
+
+  .arch-top-sm {
+    border-radius: 160px 160px 6px 6px;
+  }
+
+  .eyebrow {
+    @apply font-heading uppercase text-plum/70;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+  }
+
+  .hairline {
+    @apply border-gold/35;
+  }
+
+  .link-underline {
+    @apply relative inline-block;
+  }
+
+  .link-underline::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    height: 1px;
+    width: 100%;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .link-underline:hover::after,
+  .link-underline:focus-visible::after {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee,
+  .animate-drift {
+    animation: none !important;
+  }
+}

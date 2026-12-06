@@ -11,6 +11,7 @@ import WorkGallery from "@/components/home/WorkGallery";
 import Testimonials from "@/components/home/Testimonials";
 import CTASection from "@/components/site/CTASection";
 import { IMG } from "@/lib/images";
+import { HERO_VIDEO } from "@/lib/site";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -30,6 +31,7 @@ export const Route = createFileRoute("/")({
       { property: "og:image", content: IMG.heroPoster },
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    links: [{ rel: "preload", href: HERO_VIDEO, as: "video", type: "video/mp4" }],
   }),
   component: HomePage,
 });

@@ -3,7 +3,6 @@ import { motion, useReducedMotion } from "framer-motion";
 import { Link } from "@tanstack/react-router";
 import Petals from "@/components/site/Petals";
 import { HERO_VIDEO } from "@/lib/site";
-import { IMG } from "@/lib/images";
 import { EASE } from "@/lib/motion";
 
 const LINES = ["Real flowers,", "made to be worn."];
@@ -16,11 +15,20 @@ export default function Hero() {
   useEffect(() => {
     const el = videoRef.current;
     if (!el) return undefined;
+
+    const tryPlay = () => {
+      if (inView.current) el.play().catch(() => {});
+    };
+
+    tryPlay();
+    el.addEventListener("loadeddata", tryPlay);
+    el.addEventListener("canplay", tryPlay);
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         inView.current = entry.isIntersecting;
         if (entry.isIntersecting) {
-          el.play().catch(() => {});
+          tryPlay();
         } else {
           el.pause();
         }
@@ -28,13 +36,13 @@ export default function Hero() {
       { threshold: 0.15 }
     );
     observer.observe(el);
-    return () => observer.disconnect();
-  }, []);
 
-  const startVideo = () => {
-    const el = videoRef.current;
-    if (el && inView.current) el.play().catch(() => {});
-  };
+    return () => {
+      el.removeEventListener("loadeddata", tryPlay);
+      el.removeEventListener("canplay", tryPlay);
+      observer.disconnect();
+    };
+  }, []);
 
   return (
     <section className="relative -mt-[80px] flex min-h-[100svh] items-end overflow-hidden bg-plum md:-mt-[88px]">
@@ -42,13 +50,11 @@ export default function Hero() {
         ref={videoRef}
         className="absolute inset-0 h-full w-full object-cover"
         src={HERO_VIDEO}
-        poster={IMG.heroPoster}
         autoPlay
         muted
         loop
         playsInline
-        preload="metadata"
-        onCanPlay={startVideo}
+        preload="auto"
         aria-hidden="true"
         tabIndex={-1}
       />
